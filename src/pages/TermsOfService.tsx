@@ -54,7 +54,7 @@ const TermsOfService = () => {
           <section>
             <h2 className="text-2xl font-semibold text-gray-900 mb-4">7. Governing Law</h2>
             <p>
-              These terms are governed by the laws of the Republic of Kenya. Any disputes shall be resolved in the courts of ELDORET, Kenya.
+              These terms are governed by the laws of the Republic of Kenya. Any disputes shall be resolved in the courts of Nambale, Kenya.
             </p>
           </section>
         </div>

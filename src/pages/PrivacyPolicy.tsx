@@ -67,9 +67,7 @@ const PrivacyPolicy = () => {
             <p>
               If you have questions about this Privacy Policy, please contact us at:
               <br />
-              Email: lonamurunga.dr@gmail.com
-              <br />
-              Address: ELDORET, Uasin Gishu, Postal Code 50200
+              Address: P.O. Box 27-50409, Nambale
             </p>
           </section>
         </div>

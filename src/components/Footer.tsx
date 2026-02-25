@@ -1,4 +1,4 @@
-import { MapPin, Phone, Mail, Facebook, Twitter, Instagram } from "lucide-react";
+import { MapPin, Facebook, Twitter, Instagram } from "lucide-react";
 import nyotaLogo from "@/assets/nyota-logo-official.jpg";
 
 const Footer = () => {
@@ -65,11 +65,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start gap-3 text-xs md:text-sm text-primary-foreground/70">
                 <MapPin className="w-4 h-4 mt-0.5 flex-shrink-0" />
-                <span>ELDORET, Uasin Gishu, Postal Code 50200</span>
-              </li>
-              <li className="flex items-center gap-3 text-xs md:text-sm text-primary-foreground/70">
-                <Mail className="w-4 h-4 flex-shrink-0" />
-                <span>lonamurunga.dr@gmail.com</span>
+                <span>P.O. Box 27-50409, Nambale</span>
               </li>
             </ul>
           </div>
@@ -80,6 +76,9 @@ const Footer = () => {
           <p className="mb-2">
             <strong>Financial Disclosure:</strong> Loan products are subject to credit approval. Interest rates (APR) range from 8% to 24% per annum depending on the loan product and creditworthiness. 
             Repayment periods range from a minimum of 3 months to a maximum of 36 months.
+          </p>
+          <p>
+            Address: P.O. Box 27-50409, Nambale
           </p>
           <p>
             Example: A loan of KES 50,000 borrowed for 12 months at an APR of 12% would have a total repayment amount of KES 56,000, with monthly installments of KES 4,667.
